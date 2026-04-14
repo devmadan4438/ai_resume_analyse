@@ -1,0 +1,5 @@
+# Dependencies
+pip install fastapi uvicorn transformers torch python-multipart pymupdf python-docx
+pip install transformers==4.38.2 torch==2.2.1 --no-cache-dir
+pip install spacy
+python -m spacy download en_core_web_sm
